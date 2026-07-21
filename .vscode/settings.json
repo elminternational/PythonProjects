@@ -1,0 +1,12 @@
+{
+  "python-envs.pythonProjects": [
+    {
+      "path": "backend",
+      "envManager": "ms-python.python:venv"
+    },
+    {
+      "path": "ml-service",
+      "envManager": "ms-python.python:conda"
+    }
+  ]
+}
